@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-EpQlDLCovC2vn0XPMx7UbhWokh3x3J4UU3rEFUsWvGg='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferdian | UGC creator for apps and AI tools</title>
+<meta name="description" content="Short videos for apps and AI tools, made for Indonesian and Tier 1 audiences.">
+<link rel="canonical" href="https://imferse7en-ui.github.io/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://imferse7en-ui.github.io/">
+<meta property="og:title" content="Ferdian | UGC creator for apps and AI tools">
+<meta property="og:description" content="Short videos for apps and AI tools, made for Indonesian and Tier 1 audiences.">
+<meta property="og:image" content="https://imferse7en-ui.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#11130f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8f31d'/%3E%3Cpath d='M10 25V7h13v4.500h-8v3h7V19h-7v6z' fill='%2311130f'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Anybody;src:url(assets/fonts/anybody.woff2) format("woff2");font-weight:400 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(assets/fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#11130f;--ink2:#1d2019;--line:#3a3f33;--bone:#f1efe6;--bone2:#e2dfd2;--lime:#c8f31d;--mute-d:#b0b5a5;--mute-l:#55584d;
+--pad:clamp(1.25rem,5vw,5rem);--gap:clamp(4.500rem,10vw,8.500rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.250rem;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.55 "Instrument Sans",system-ui,sans-serif;background:var(--ink);color:var(--bone);overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,.num{font-family:Anybody,Impact,sans-serif;font-weight:900;font-stretch:115%;line-height:.98;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5.600vw,4.750rem)}
+p{text-wrap:pretty}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
+section{padding-block:var(--gap)}
+.bone{background:var(--bone);color:var(--ink)}
+.lead{font-size:clamp(1.0625rem,1.500vw,1.25rem);max-width:36rem;margin-top:1.4rem;color:var(--mute-d)}
+.bone .lead{color:var(--mute-l)}
+
+.nav{position:sticky;top:0;z-index:10;background:var(--ink);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:2rem;min-height:4.250rem}
+.brand{font:900 1.25rem/1 Anybody,sans-serif;font-stretch:125%;text-decoration:none;margin-right:auto}
+.nav a.l{text-decoration:none;font-weight:500;padding-block:.6rem}
+.nav a.l:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;min-height:3.250rem;padding:.7rem 1.500rem;border-radius:6px;border:2px solid transparent;font:600 1rem/1.2 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.btn.p{background:var(--lime);color:var(--ink)}.btn.p:hover{background:var(--bone)}
+.btn.s{background:none;border-color:currentColor;color:inherit}.btn.s:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.nav .btn{min-height:2.750rem;padding:.5rem 1.1rem}
+
+.hero{padding-block:clamp(2.500rem,5vw,4.500rem) clamp(4rem,7vw,6rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(15rem,27vw,23rem));gap:clamp(2rem,5vw,5rem);align-items:center}
+h1{font-size:clamp(2.700rem,6vw,5.900rem);line-height:.95}
+h1 span{display:block}
+h1 .fix{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.25em}
+h1 del{position:relative;text-decoration:none;font-stretch:60%;font-weight:600;color:var(--mute-d)}
+h1 del::after{content:"";position:absolute;left:-6%;right:-6%;top:54%;height:.11em;background:var(--lime);transform:rotate(-7deg);transform-origin:left;border-radius:9px}
+h1 ins{text-decoration:none;color:var(--lime)}
+.acts{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.200rem}
+
+.slot{position:relative;overflow:hidden;background:var(--ink2);border:2px solid var(--line);border-radius:14px;aspect-ratio:4/5;display:grid;place-items:center;text-align:center;color:var(--mute-d);font-size:.95rem}
+.slot>img,.slot>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot.empty{border-style:dashed;border-color:#6a7060}
+.bone .slot.empty{background:var(--bone2);border-color:#8c8e80;color:var(--mute-l)}
+.slot small{display:block;font-size:.875rem;opacity:.9}
+.hero .slot{box-shadow:14px 14px 0 var(--lime);margin:0 14px 14px 0}
+
+.nums{background:var(--lime);color:var(--ink);padding-block:clamp(2.500rem,5vw,4rem)}
+.nums dl{display:grid;grid-template-columns:1.35fr 1.35fr .7fr;gap:2rem}
+.nums div{display:flex;flex-direction:column-reverse}
+.nums dt{font-weight:600;font-size:1.125rem;margin-top:.500rem}
+.nums dd{margin:0;font-size:clamp(3rem,9.500vw,8.500rem);line-height:.85}
+
+.brands{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;padding:0;list-style:none}
+.brands li{display:grid;place-items:center;height:clamp(7.500rem,13vw,11rem);border-radius:14px;padding:1.25rem}
+.brands img{width:100%;max-width:11.500rem;max-height:3.500rem;object-fit:contain}
+
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2.500vw,2.250rem);margin-top:3.250rem}
+.v .slot{aspect-ratio:9/16;border-radius:24px}
+.v figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.800rem;font-weight:600}
+.v figcaption a{text-underline-offset:.2em}
+.v .n{font-weight:400;color:var(--mute-d);white-space:nowrap}.bone .v .n{color:var(--mute-l)}
+.phones .v{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.phones figcaption{display:block;margin:0 0 1rem}
+.phones .n{display:block;font:900 clamp(2rem,4.600vw,4rem)/1 Anybody,sans-serif;color:var(--lime);margin-bottom:.4rem}
+.phones .n i{font:400 1rem/1 "Instrument Sans",sans-serif;color:var(--mute-d);margin-left:.35rem}
+i{font-style:normal}
+
+.tape{overflow:hidden;padding-block:2.600rem;background:linear-gradient(var(--ink) 50%,var(--bone) 50%)}
+.tape>div{background:var(--lime);color:var(--ink);transform:rotate(-1.600deg);width:104%;margin-left:-2%;padding-block:.95rem;overflow:hidden}
+.tape p{display:flex;width:max-content;animation:run 38s linear infinite;font:900 clamp(1.1rem,2.200vw,1.750rem)/1.1 Anybody,sans-serif;white-space:nowrap}
+.tape b{font-weight:inherit;padding-right:3.500rem}
+.tape b:nth-child(even){font-stretch:60%;font-weight:600}
+@keyframes run{to{transform:translateX(-50%)}}
+
+#tier1{padding-top:calc(var(--gap)*.7)}
+.t1{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2.500rem,6vw,6rem);align-items:center}
+mark{white-space:nowrap;background:var(--lime);color:inherit;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#indonesia mark{color:var(--ink)}
+#listT1{align-items:end}.bone .phones .n{color:var(--ink)}.phones .f{display:block;font-weight:400;color:var(--mute-l)}
+#about{padding-top:0}.about{border-top:2px solid var(--ink);padding-top:var(--gap)}
+.t1.solo{grid-template-columns:minmax(0,1fr)}.t1.solo h2{font-size:clamp(2.300rem,7vw,6.250rem);max-width:13em}
+.t1.duo .phones{grid-template-columns:1fr 1fr;margin-top:0}
+.ins{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.ins .slot{aspect-ratio:9/17}
+.ins figcaption{margin-top:.7rem;font-weight:600}
+.ins .num{display:block;font-size:2.600rem}
+
+.row{margin-top:clamp(3rem,6vw,5rem)}
+.row header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.500rem;margin-bottom:1.500rem}
+.row h3{font-size:clamp(1.500rem,3vw,2.400rem)}
+.row header p{color:var(--mute-d)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(11.500rem,18.200vw,15.500rem);gap:1.1rem;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:4px;padding:4px 4px 1.200rem;margin:-4px;scrollbar-color:var(--line) transparent}
+.rail .v{scroll-snap-align:start}
+
+.about{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(2.500rem,7vw,7rem);align-items:center}
+.about p{font-size:clamp(1.1rem,1.600vw,1.350rem);max-width:38rem;margin-top:1.500rem}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(2rem,6vw,6rem);margin-top:clamp(3.500rem,7vw,6rem)}
+.svc div{border-top:2px solid var(--ink);padding:1.500rem 0 2.500rem}
+.svc h3{font-size:clamp(1.25rem,2vw,1.650rem);font-weight:800;font-stretch:95%;margin-bottom:.7rem;letter-spacing:-.01em}
+.svc p{color:var(--mute-l);max-width:30rem}
+
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2.500rem;margin-top:3rem}
+blockquote{font-size:1.3rem;line-height:1.4}.quotes figcaption{margin-top:1rem;color:var(--mute-d)}
+
+#contact{border-top:1px solid var(--line);text-align:center;padding-block:clamp(5rem,10vw,9rem)}
+#contact h2{font-size:clamp(1.900rem,9.600vw,8.250rem);line-height:.96}
+#contact h2 span{display:block}
+#contact .out{color:var(--ink);-webkit-text-stroke:.045em var(--bone);paint-order:stroke fill}
+#contact .hot{color:var(--lime)}
+#contact .lead{margin:2rem auto 0;text-transform:uppercase;font-weight:600;font-size:clamp(.875rem,1.200vw,1.0625rem);letter-spacing:.08em}
+#contact .acts{justify-content:center;gap:1.250rem}
+.btn.xl{min-height:4rem;padding:.9rem 1.900rem;font-size:1.125rem}
+#mail{box-shadow:7px 7px 0 var(--bone);transition:transform .15s,box-shadow .15s}
+#mail:hover{background:var(--lime);transform:translate(7px,7px);box-shadow:0 0 0 var(--bone)}
+footer{padding-block:1.750rem;border-top:1px solid var(--line);color:var(--mute-d);font-size:.95rem}
+
+@media(max-width:820px){
+ .nav a.l{display:none}
+ .hero .wrap,.t1,.about{grid-template-columns:minmax(0,1fr)}
+ h1{font-size:clamp(2.500rem,12.200vw,5.500rem)}
+ .hero .slot{max-width:24rem}
+ .brands,.phones{grid-template-columns:1fr 1fr}
+ .phones{row-gap:2.750rem}
+ .about .slot{max-width:20rem}
+}
+@media(max-width:560px){
+ .nums dl{grid-template-columns:1fr;gap:1.750rem}.nums dd{font-size:5rem}
+ .svc{grid-template-columns:1fr}
+ .acts .btn{flex:1 1 auto;justify-content:center}
+}
+@media(max-width:350px){
+ h1{font-size:calc((100vw - 2.5rem)/7.3)}
+ .nav .wrap{gap:.6rem}.brand{font-size:1rem}
+ .nav .btn{padding:.5rem .6rem;font-size:.8125rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tape p{animation:none}}
+</style>
+</head>
+<body>
+<div class="nav"><nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top">Ferdian</a>
+  <a class="l" href="#indonesia">Indonesia</a><a class="l" href="#tier1">Tier 1</a><a class="l" href="#about">About</a>
+  <a class="btn p" href="#contact">Work with me</a>
+</nav></div>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1><span>I make apps</span><span class="fix"><del>easy</del> <ins>impossible</ins></span><span>to scroll past.</span></h1>
+    <p class="lead">I'm Ferdian, a UGC creator for apps and AI tools. I turn your product into short videos, in Indonesian for Indonesia and in English for the US and Tier 1.</p>
+    <div class="acts"><a class="btn p" href="#contact">Work with me</a><a class="btn s" href="#indonesia">For Indonesia</a><a class="btn s" href="#tier1">For Tier 1</a></div>
+  </div>
+  <div id="heroPhoto"></div>
+</div></section>
+
+<section class="nums" aria-label="Results"><div class="wrap"><dl id="nums"></dl></div></section>
+
+<section class="bone"><div class="wrap">
+  <h2>Brands I've made videos for</h2>
+  <ul class="brands">
+    <li style="background:#fff"><img src="assets/logos/goprep.png" alt="GoPrep"></li>
+    <li style="background:#121212"><img src="assets/logos/picsart.png" alt="Picsart"></li>
+    <li style="background:#fff"><img src="assets/logos/readever.png" alt="ReadEver"></li>
+    <li style="background:#000"><img src="assets/logos/yope.png" alt="Yope"></li>
+  </ul>
+</div></section>
+
+<section id="indonesia"><div class="wrap">
+  <h2>Made for <mark>Indonesia.</mark></h2>
+  <p class="lead">Videos for Indonesian audiences. The most viewed come first, then three formats to pick from.</p>
+  <div class="phones" id="bestList"></div>
+  <div id="rows"></div>
+</div></section>
+
+<div class="tape" aria-hidden="true"><div><p id="tape"></p></div></div>
+
+<section class="bone" id="tier1"><div class="wrap t1">
+  <div>
+    <h2>Built for <mark>Tier 1.</mark> Ready for your market.</h2>
+    <p class="lead">Hooks, scripts and captions in English, shaped around how US viewers scroll.</p>
+  </div>
+  <div class="ins" id="insight"></div>
+</div>
+<div class="wrap"><div class="phones" id="listT1"></div></div></section>
+
+<section class="bone" id="about"><div class="wrap">
+  <div class="about">
+    <div id="aboutPhoto"></div>
+    <div><h2>It started with a strict teacher</h2>
+      <p>I started with a strict AI teacher who roasted my English. Those skits pulled in millions of views, and taught me what makes people stop, laugh and remember an app.</p>
+      <p>Now I bring the same approach to apps and AI tools, for Indonesia and for Tier 1 markets. I write it, film it and edit it myself.</p></div>
+  </div>
+  <div class="svc">
+    <div><h3>UGC videos</h3><p>Short videos for TikTok, Reels and Shorts that feel like a person talking, with your app at the center.</p></div>
+    <div><h3>Hooks and scripts</h3><p>Concepts written in Indonesian or English, with several hooks to test.</p></div>
+    <div><h3>App demos and reviews</h3><p>The feature that matters, shown on screen and explained in plain words.</p></div>
+    <div><h3>Editing</h3><p>Tight cuts, readable captions and clean sound, ready to post or run as an ad.</p></div>
+  </div>
+</div></section>
+
+<section id="testi" hidden><div class="wrap"><h2>What brands say</h2><div class="quotes" id="quotes"></div></div></section>
+
+<section id="contact"><div class="wrap">
+  <h2><span>The best ads</span> <span class="out">don't feel</span> <span class="hot">like ads.</span></h2>
+  <p class="lead">Tell me about your product. Reply within 24h.</p>
+  <div class="acts"><a class="btn p xl" id="mail" data-mail></a><button class="btn s xl" id="copy" type="button">Copy email</button></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Ferdian. Based in Indonesia, working with brands worldwide.</div></footer>
+
+<script src="content.js"></script>
+<script>
+(function(){
+const P=window.PORTFOLIO,$=id=>document.getElementById(id);
+const el=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k);return e};
+function slot(file,label,size,cover){
+  const s=el("div","slot");
+  if(!file){s.classList.add("empty");s.append(el("div","",label,el("small","",size)));return s}
+  const src=/^https?:/.test(file)?file:"assets/media/"+encodeURIComponent(file);
+  if(/\.(mp4|webm|mov|m4v)$/i.test(file)){const v=el("video");v.src=cover?src:src+"#t=0.1";v.controls=true;v.playsInline=true;v.preload=cover?"none":"metadata";if(cover)v.poster="assets/media/"+encodeURIComponent(cover);v.setAttribute("aria-label",label);
+    v.addEventListener("play",()=>document.querySelectorAll("video").forEach(o=>o!==v&&o.pause()));s.append(v)}
+  else{const i=el("img");i.src=src;i.alt=label;i.loading="lazy";s.append(i)}
+  return s}
+function video(v){
+  let name=el("span","",v.brand);
+  if(v.link){name=el("a","",v.brand);name.href=v.link;name.target="_blank";name.rel="noopener"}
+  const cap=el("figcaption"),n=v.views?el("span","n",v.views,el("i",""," views")):"";
+  cap.append(name,n);
+  return {cap,fig:el("figure","v",slot(v.file,v.file?v.brand+" video":"Video slot","9:16",v.cover),cap),name,n}}
+$("heroPhoto").append(slot(P.fotoHero,P.fotoHero?"Portrait of Ferdian":"Your photo","4:5"));
+$("aboutPhoto").append(slot(P.fotoAbout,P.fotoAbout?"Ferdian laughing next to Preppy, the angry AI teacher on screen":"Your photo","4:5"));
+P.angka.forEach(a=>$("nums").append(el("div","",el("dt","",a.label),el("dd","num",a.nilai))));
+P.videoTerbaik.forEach(v=>{const r=video(v);r.cap.prepend(r.n);$("bestList").append(r.fig)});
+const ins=P.insightTier1.filter(x=>x.file);if(!ins.length){$("insight").remove();document.querySelector(".t1").classList.add("solo")}
+ins.forEach(x=>{const c=el("figcaption");if(x.persen)c.append(el("span","num",x.persen));c.append(x.ket);$("insight").append(el("figure","",slot(x.file,x.file?x.ket:"Screenshot slot","Portrait"),c))});
+const rows=(list,id)=>list.forEach(k=>{const vs=k.video.filter(v=>v.file);if(!vs.length)return;const r=el("div","rail");r.tabIndex=0;r.setAttribute("role","region");r.setAttribute("aria-label",k.format+" videos");
+  vs.forEach(v=>r.append(video(v).fig));
+  $(id).append(el("div","row",el("header","",el("h3","",k.format),el("p","",k.ket)),r))});
+rows(P.karya,"rows");
+const t1=P.karyaTier1.filter(v=>v.file);t1.forEach(v=>{const r=video({...v,brand:v.brand||v.format});r.cap.prepend(r.n);if(v.brand)r.cap.append(el("span","f",v.format));$("listT1").append(r.fig)});
+if(!ins.length&&t1.length<=2){const g=document.querySelector(".t1");g.classList.remove("solo");g.classList.add("duo");g.append($("listT1"))}
+if(P.testimoni.length){$("testi").hidden=false;P.testimoni.forEach(t=>$("quotes").append(el("figure","",el("blockquote","",t.kutipan),el("figcaption","",t.nama+", "+t.jabatan))))}
+const words=["Apps and AI tools","Indonesia","Tier 1","Talking head","Hook + demo","Skits","Written, filmed, edited"];
+for(let i=0;i<4;i++)words.forEach(w=>$("tape").append(el("b","",w)));
+const m=P.kontak.email;$("mail").textContent=m;const draft="Hi Ferdian,\n\nOur app is [app name or link].\nWe want to reach [Indonesia, Tier 1 or both].\nOur rate is [your rate per video].\n\nGot any ideas?";
+document.querySelectorAll("[data-mail]").forEach(a=>a.href="mailto:"+m+"?subject="+encodeURIComponent("UGC for our app")+"&body="+encodeURIComponent(draft.replace(/\n/g,"\r\n")));
+$("copy").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(m);b.textContent="Email copied"}catch{getSelection().selectAllChildren($("mail"));b.textContent="Press Ctrl+C to copy"}setTimeout(()=>b.textContent="Copy email",2200)};
+})();
+</script>
+</body>
+</html>
