@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-dQUsq+pSiAR3x2pQtyetmCmlvSZDSQo7L3IqcnpOCcA='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JEna2DPwFc/ve8SBmWUaew9BcVcRn6z1qhkFex71ru0='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ferdian | UGC creator for apps and AI tools</title>
 <meta name="description" content="Short videos for apps and AI tools, made for Indonesian and Tier 1 audiences.">
@@ -103,10 +103,10 @@ mark{white-space:nowrap;background:var(--lime);color:inherit;padding:0 .14em;box
 .t1.duo .phones{grid-template-columns:1fr 1fr;margin-top:0}
 .ins{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
 .ins .slot{aspect-ratio:9/17}
-.aud{margin-top:clamp(1.8rem,3.5vw,2.8rem);max-width:32rem}
-.aud .big{display:flex;align-items:center;gap:1rem;font-weight:600;line-height:1.3}
-.aud .big b{font-size:clamp(3rem,6vw,4.250rem);line-height:1;letter-spacing:-.03em}
-.aud .big span{max-width:13em}
+.aud{margin-top:clamp(3rem,6vw,5rem);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.aud figure{margin:0;max-width:24rem;width:100%;justify-self:end}
+.aud img{display:block;width:100%;height:auto;border-radius:1.2rem;border:2px solid var(--line)}
+.aud figcaption{margin-top:.7rem;color:var(--mute-l)}
 .aud ul{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.7rem}
 .aud li{display:grid;grid-template-columns:8.500rem 1fr 3.400rem;gap:.9rem;align-items:center}
 .aud li b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
@@ -147,7 +147,8 @@ footer{padding-block:1.750rem;border-top:1px solid var(--line);color:var(--mute-
 
 @media(max-width:820px){
  .nav a.l{display:none}
- .hero .wrap,.t1,.about{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap,.t1,.aud,.about{grid-template-columns:minmax(0,1fr)}
+ .aud figure{justify-self:start}
  h1{font-size:clamp(2.500rem,12.200vw,5.500rem)}
  .hero .slot{max-width:24rem}
  .brands,.phones{grid-template-columns:1fr 1fr}
@@ -264,9 +265,11 @@ $("heroPhoto").append(slot(P.fotoHero,P.fotoHero?"Portrait of Ferdian":"Your pho
 $("aboutPhoto").append(slot(P.fotoAbout,P.fotoAbout?"Ferdian laughing next to Preppy, the angry AI teacher on screen":"Your photo","4:5"));
 P.angka.forEach(a=>$("nums").append(el("div","",el("dt","",a.label),el("dd","num",a.nilai))));
 P.videoTerbaik.forEach(v=>{const r=video(v);r.cap.prepend(r.n);$("bestList").append(r.fig)});
-const A=P.penontonTier1;if(A&&A.negara.length){const d=el("div","aud"),h=el("p","big"),u=el("ul");h.append(el("b","",A.total),el("span","",A.ket));
+const A=P.penontonTier1;if(A&&A.negara.length){const d=el("div","wrap"),g=el("div","aud"),c=el("div"),u=el("ul");
 A.negara.forEach(([n,p])=>{const l=el("li"),i=el("i");i.style.setProperty("--p",p/A.negara[0][1]*100+"%");l.append(el("span","",n),i,el("b","",p+"%"));u.append(l)});
-d.append(h,u,el("small","",A.sumber));document.querySelector(".t1>div").append(d)}
+c.append(el("h3","",A.judul),u,el("small","",A.sumber));g.append(c);
+if(A.foto){const m=el("img");m.src="assets/media/"+encodeURIComponent(A.foto);m.alt="Instagram Reel insights on Ferdian's phone showing viewers by country";m.loading="lazy";m.width=1086;m.height=1448;g.append(el("figure","",m,el("figcaption","",A.ketFoto)))}
+d.append(g);$("tier1").append(d)}
 const ins=P.insightTier1.filter(x=>x.file);if(!ins.length){$("insight").remove();document.querySelector(".t1").classList.add("solo")}
 ins.forEach(x=>{const c=el("figcaption");if(x.persen)c.append(el("span","num",x.persen));c.append(x.ket);$("insight").append(el("figure","",slot(x.file,x.file?x.ket:"Screenshot slot","Portrait"),c))});
 const rows=(list,id)=>list.forEach(k=>{const vs=k.video.filter(v=>v.file);if(!vs.length)return;const r=el("div","rail");r.tabIndex=0;r.setAttribute("role","region");r.setAttribute("aria-label",k.format+" videos");
