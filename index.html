@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JEna2DPwFc/ve8SBmWUaew9BcVcRn6z1qhkFex71ru0='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-eaAS3ZJDnUlY2EX9OwZ1Q2fTgiraIUJPU2xpTWXgmYc='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ferdian | UGC creator for apps and AI tools</title>
 <meta name="description" content="Short videos for apps and AI tools, made for Indonesian and Tier 1 audiences.">
@@ -242,7 +242,7 @@ footer{padding-block:1.750rem;border-top:1px solid var(--line);color:var(--mute-
 </main>
 <footer><div class="wrap">© 2026 Ferdian. Based in Indonesia, working with brands worldwide.</div></footer>
 
-<script src="content.js?v=d38933c7a3"></script>
+<script src="content.js?v=0c41fd6b2a"></script>
 <script>
 (function(){
 const P=window.PORTFOLIO,$=id=>document.getElementById(id);
@@ -268,7 +268,7 @@ P.videoTerbaik.forEach(v=>{const r=video(v);r.cap.prepend(r.n);$("bestList").app
 const A=P.penontonTier1;if(A&&A.negara.length){const d=el("div","wrap"),g=el("div","aud"),c=el("div"),u=el("ul");
 A.negara.forEach(([n,p])=>{const l=el("li"),i=el("i");i.style.setProperty("--p",p/A.negara[0][1]*100+"%");l.append(el("span","",n),i,el("b","",p+"%"));u.append(l)});
 c.append(el("h3","",A.judul),u,el("small","",A.sumber));g.append(c);
-if(A.foto){const m=el("img");m.src="assets/media/"+encodeURIComponent(A.foto);m.alt="Instagram Reel insights on Ferdian's phone showing viewers by country";m.loading="lazy";m.width=1086;m.height=1448;g.append(el("figure","",m,el("figcaption","",A.ketFoto)))}
+if(A.foto){const m=el("img");m.src="assets/media/"+encodeURIComponent(A.foto);m.alt="Instagram Reel insights on Ferdian's phone showing viewers by country";m.loading="lazy";m.width=636;m.height=890;g.append(el("figure","",m,el("figcaption","",A.ketFoto)))}
 d.append(g);$("tier1").append(d)}
 const ins=P.insightTier1.filter(x=>x.file);if(!ins.length){$("insight").remove();document.querySelector(".t1").classList.add("solo")}
 ins.forEach(x=>{const c=el("figcaption");if(x.persen)c.append(el("span","num",x.persen));c.append(x.ket);$("insight").append(el("figure","",slot(x.file,x.file?x.ket:"Screenshot slot","Portrait"),c))});
