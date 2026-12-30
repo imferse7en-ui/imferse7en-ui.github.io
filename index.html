@@ -70,10 +70,11 @@ h1 ins{text-decoration:none;color:var(--lime)}
 .nums dt{font-weight:600;font-size:1.125rem;margin-top:.500rem}
 .nums dd{margin:0;font-size:clamp(3rem,9.500vw,8.500rem);line-height:.85}
 
-.brands{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;padding:0;list-style:none}
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem;padding:0;list-style:none}
 .brands li{display:grid;place-items:center;height:clamp(7.500rem,13vw,11rem);border-radius:14px;padding:1.25rem}
 .brands img{width:100%;max-width:11.500rem;max-height:3.500rem;object-fit:contain}
 
+.brands .tall{max-width:9rem}
 .phones{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2.500vw,2.250rem);margin-top:3.250rem}
 .v .slot{aspect-ratio:9/16;border-radius:24px}
 .v figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.800rem;font-weight:600}
@@ -176,12 +177,14 @@ footer{padding-block:1.750rem;border-top:1px solid var(--line);color:var(--mute-
 <section class="nums" aria-label="Results"><div class="wrap"><dl id="nums"></dl></div></section>
 
 <section class="bone"><div class="wrap">
-  <h2>Brands I've made videos for</h2>
+  <h2>Brands I've worked with</h2>
   <ul class="brands">
     <li style="background:#fff"><img src="assets/logos/goprep.png" alt="GoPrep"></li>
+    <li style="background:#fff"><img src="assets/logos/gospeak.png" alt="GoSpeak"></li>
     <li style="background:#121212"><img src="assets/logos/picsart.png" alt="Picsart"></li>
     <li style="background:#fff"><img src="assets/logos/readever.png" alt="ReadEver"></li>
     <li style="background:#000"><img src="assets/logos/yope.png" alt="Yope"></li>
+    <li style="background:#121212"><img class="tall" src="assets/logos/meshy.svg" alt="Meshy AI"></li>
   </ul>
 </div></section>
 
